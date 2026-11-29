@@ -1,0 +1,154 @@
+/* Minimal academic homepage */
+
+:root {
+  --text: #222;
+  --muted: #666;
+  --link: #1772d0;
+  --link-hover: #f09228;
+  --rule: #e5e5e5;
+}
+
+* { box-sizing: border-box; }
+
+html { -webkit-text-size-adjust: 100%; }
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font-family: "Lato", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+a { color: var(--link); text-decoration: none; }
+a:hover, a:focus { color: var(--link-hover); }
+
+.container {
+  max-width: 860px;
+  margin: 0 auto;
+  padding: 56px 24px 40px;
+}
+
+/* ---------- Intro ---------- */
+.intro {
+  display: flex;
+  gap: 40px;
+  align-items: flex-start;
+  margin-bottom: 28px;
+}
+
+.photo { flex: 0 0 200px; }
+.photo img {
+  display: block;
+  width: 200px;
+  height: auto;
+  border-radius: 4px;
+}
+.photo.no-photo { display: none; }
+
+.about { flex: 1; min-width: 0; }
+
+h1 {
+  margin: 0 0 2px;
+  font-size: 34px;
+  font-weight: 400;
+  letter-spacing: 0.2px;
+}
+
+.position {
+  margin: 0;
+  font-size: 18px;
+  color: var(--muted);
+}
+
+.contact {
+  margin: 2px 0 0;
+  color: var(--muted);
+  font-family: "SFMono-Regular", Menlo, Consolas, monospace;
+  font-size: 14px;
+}
+
+.links { margin: 6px 0 16px; }
+.links .sep { color: #bbb; margin: 0 6px; }
+
+.about p { margin-top: 0; }
+.about > p:last-child { margin-bottom: 0; }
+
+/* ---------- Sections ---------- */
+h2 {
+  margin: 36px 0 12px;
+  padding-bottom: 6px;
+  font-size: 22px;
+  font-weight: 400;
+  border-bottom: 1px solid var(--rule);
+}
+
+.note {
+  margin: 0 0 18px;
+  color: var(--muted);
+  font-size: 15px;
+}
+
+/* ---------- Publications ---------- */
+.pubs {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.pubs li { margin-bottom: 22px; }
+
+.pubs .title {
+  font-weight: 700;
+  font-size: 16.5px;
+}
+
+.pubs .authors { color: var(--text); }
+.pubs .me { font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+
+.pubs .venue {
+  font-style: italic;
+  color: var(--muted);
+}
+.pubs .venue b { font-style: normal; font-weight: 700; color: var(--text); }
+
+.tag {
+  display: inline-block;
+  margin-left: 6px;
+  padding: 0 7px;
+  font-style: normal;
+  font-size: 12.5px;
+  line-height: 20px;
+  border-radius: 3px;
+  background: #eef3fa;
+  color: #34557a;
+  vertical-align: 1px;
+}
+a.tag.award { background: #fdf1e3; color: #b35c00; }
+a.tag.award:hover { background: #fbe2c3; }
+
+.pubs .extra { font-size: 14.5px; }
+
+sup { font-size: 0.7em; line-height: 0; }
+
+/* ---------- Footer ---------- */
+footer {
+  margin-top: 48px;
+  padding-top: 12px;
+  border-top: 1px solid var(--rule);
+  color: #999;
+  font-size: 13px;
+}
+footer p { margin: 0; }
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+  .container { padding-top: 32px; }
+  .intro { flex-direction: column; align-items: center; gap: 20px; }
+  .photo { flex-basis: auto; }
+  .photo img { width: 170px; }
+  .about h1, .about .position, .about .contact, .about .links { text-align: center; }
+  h1 { font-size: 30px; }
+}
