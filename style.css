@@ -152,3 +152,5 @@ footer p { margin: 0; }
   .about h1, .about .position, .about .contact, .about .links { text-align: center; }
   h1 { font-size: 30px; }
 }
+
+.pubs .press { font-size: 14.5px; color: var(--muted); }
